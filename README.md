@@ -2,7 +2,7 @@
 
 [![Hits](https://hits.sh/github.com/vfishv.svg?label=Views)](https://hits.sh/github.com/vfishv/)
 
-![Profile Views](https://komarev.com/ghpvc/?username=你的用户名&label=Views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=vfishv&label=Views&color=0e75b6&style=flat)
 
 
 <!--
