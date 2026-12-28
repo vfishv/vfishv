@@ -2,8 +2,6 @@
 
 [![Hits](https://hits.sh/github.com/vfishv.svg?label=Views)](https://hits.sh/github.com/vfishv/)
 
-![Profile Views](https://komarev.com/ghpvc/?username=vfishv&label=Views&color=0e75b6&style=flat)
-
 
 <!--
 **vfishv/vfishv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
